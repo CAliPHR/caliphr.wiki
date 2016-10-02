@@ -15,7 +15,7 @@ The following sections detail how to setup and install a local instance of the C
 * In the Gradle Tasks view, run the `classes` task (in the `build` group) of the `caliphr-hqmf` project.
 * In the Gradle Tasks view, run the `classes` task (in the `build` group) of the `caliphr-web` project.
 * In Package Explorer, right-click on the `caliphr-hqmf` project and select `Gradle -> Refresh Gradle Project`
-* In a short while your project should be built error-free in eclipse.  In some instances you may need to also select `Project -> Clean` and/or restart your eclipse for all build errors to resolve.
+* In a short while your project should be built error-free in eclipse.  In some instances you may need to also select `Project -> Clean` and/or restart your eclipse for all build errors to resolve.  (You may see errors in various .xsd files that can be safely ignored.)
 
 # Bundle Download
 * The measure bundle must be downloaded separately from the [Project Cypress](http://projectcypress.org/) site at [https://cypressdemo.healthit.gov/measure_bundles/bundle-2.6.0.zip](https://cypressdemo.healthit.gov/measure_bundles/bundle-2.6.0.zip).  (If you do not have an account already, sign up for one [here](https://cypressdemo.healthit.gov/users/sign_up).)
