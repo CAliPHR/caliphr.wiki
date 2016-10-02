@@ -14,7 +14,6 @@ The following sections detail how to setup and install a local instance of the C
 * Once finished importing, there will be many build errors showing in the Problems view.  This is because there are still several files that need to be generated in the next steps.
 * In the Gradle Tasks view, run the `classes` task (in the `build` group) of the `caliphr-hqmf` project.
 * In the Gradle Tasks view, run the `classes` task (in the `build` group) of the `caliphr-web` project.
-* In Package Explorer, right-click on the `caliphr-service` project and select `Gradle -> Refresh Gradle Project`
 * In Package Explorer, right-click on the `caliphr-hqmf` project and select `Gradle -> Refresh Gradle Project`
 * In a short while your project should be built error-free in eclipse.  In some instances you may need to also select `Project -> Clean` and/or restart your eclipse for all build errors to resolve.
 
