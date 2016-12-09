@@ -8,7 +8,7 @@ The following sections detail how to setup and install a local instance of the C
 
 # Eclipse Setup (tested with Eclipse Neon)
 * Before launching your eclipse, you need to apply the Lombok plugin.  Follow the instructions [here](https://projectlombok.org/download.html).  (Basically, download and run `lombok.jar` by double clicking on it, and select the location of your Eclipse installation).
-* Make sure your Eclipse is set up to use a JDK, not only a JRE.  (JDK 8.0 or higher is required).
+* Make sure your Eclipse is set up to use a JDK, not only a JRE.  (JDK 8.0 or higher is required).  It is also suggested to configure your Eclipse to use at least 1024mb of memory (such as by setting `-Xmx1024m` in the `eclipse.ini` file)
 * Clone the [caliphr repo](../../) in your workspace (or download and extract the zip file).
 * Select `File -> Import -> Gradle Project` and select the `caliphr `folder as your root directory.  Select Finish.
 * Once finished importing, there will be many build errors showing in the Problems view.  This is because there are still several files that need to be generated in the next steps.
