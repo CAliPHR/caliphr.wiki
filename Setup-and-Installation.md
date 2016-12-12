@@ -32,3 +32,6 @@ The following sections detail how to setup and install a local instance of the C
 * Access the application at [https://localhost:8445/](https://localhost:8445/)
 * Login with user `test@test.com` with initial password `'123456'`.
 * An email will be generated with a link to change your password after initial login.  (Find the email in PaperCut).
+
+# XDS.b Gateway
+* If you choose to send CDA files to the XSD.b Gateway (like from a messaging/integration solution such as [Mirth Connect](https://www.mirth.com/)), configure your sending program to the following URL for the web service: `http://localhost:8081/ws/XDSb.wsdl` (or `https://localhost:8444/ws/XDSb.wsdl`).
