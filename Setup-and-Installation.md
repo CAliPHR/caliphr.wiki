@@ -5,6 +5,7 @@ The following sections detail how to setup and install a local instance of the C
 * Connect to the database using a SQL client ([pgAdmin](https://pgadmin.org) is recommended).
 * Open a SQL window and execute the contents of [caliphr/database/schema/caliphr.sql](../blob/master/database/schema/caliphr.sql) and [caliphr/database/reference/reference_data.sql](../blob/master/database/reference/reference_data.sql).
 * Create a Login Role called `caliphr_db_user` with password `'n6N6pJgqjp2re9G'`.  For simplicity, give this user role privileges of superuser.  (For production applications, you would want to restrict the user's access).
+* Create a database with default settings with the name `caliphr_db`.
 
 # Eclipse Setup (tested with Eclipse Neon)
 * Before launching your eclipse, you need to apply the Lombok plugin.  Follow the instructions [here](https://projectlombok.org/download.html).  (Basically, download and run `lombok.jar` by double clicking on it, and select the location of your Eclipse installation).
